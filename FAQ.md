@@ -6,9 +6,6 @@ Both calendars and task lists can be accessed. This FAQ will show you how to set
 # Disclaimer
 This provider enables write support to Google Calendar. Although highly unlikely, it is possible that you could lose (parts of) your data here. Neither the author, nor Mozilla, nor the Thunderbird team can be held responsible for that.
 
-_You can find a German translation of this page at [support.mozillamessaging.com](https://support.mozillamessaging.com/de/kb/FAQ+zur+GDATA-Erweiterung+f%C3%BCr+Google+Kalender)._
-
-_Eine Übersetzung dieser Seite ins Deutsche finden Sie auf [support.mozillamessaging.com](https://support.mozillamessaging.com/de/kb/FAQ+zur+GDATA-Erweiterung+f%C3%BCr+Google+Kalender)._
 
 # Getting the Provider
 ## Downloading
