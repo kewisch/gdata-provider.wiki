@@ -1,0 +1,1 @@
+I've moved the FAQ to the [Home page](https://github.com/kewisch/gdata-provider/wiki) now.
