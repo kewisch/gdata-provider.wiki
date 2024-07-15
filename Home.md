@@ -25,15 +25,11 @@ Before reporting a bug, carefully check [this list](https://github.com/kewisch/g
 This option is useful for more verbose logging to diagnose problems you are having. It is also a good thing to look at before posting on the discussion group:
 
 * In Thunderbird:
-    * Open your application preferences (Tools or Edit Menu)
-    * Select the `Advanced` icon at the top.
-    * Click on the `General` tab, below the icons.
-    * Select `Advanced Configuration` or `Config Editor`, whichever is available
-    * Right Click on an empty space in the list of preferences
-    * Select `New` → `Boolean`
-    * Enter `calendar.debug.log` as the preference name
-    * Pick `true` as the Boolean value.
-    * Repeat the same for `calendar.debug.log.verbose`
+    * Open your Thunderbird settings (In the ☰ menu, click `Settings`)
+    * Go to the `General` settings in the sidebar
+    * At the very bottom, select `Config Editor`
+    * Search for `calendar.debug.log` as the preference name and set to `true`
+    * Repeat for `calendar.debug.log.verbose`
 
 Afterwards you will be able to see the debug messages in the error console (Tools Menu → Error Console). To be sure you are getting all messages it is advisable to restart the application after setting the preference.
 
