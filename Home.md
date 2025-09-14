@@ -61,14 +61,8 @@ No problem! As long as you have this calendar added in the Google Calendar web i
 ### Why do all events I create or edit through Lightning have wrong times?
 Is your local timezone set up correctly in the Lightning preferences? If not, all events you edit will have the first timezone with the same offset as the original timezone it was set in. Also, created events will use the timezone that was originally set in your timezones preference.
 
-### I cannot seem to create a calendar that supports tasks and events at once?
-With the new calendar wizard, you can subscribe either to a task list or a calendar. Its not possible to create one entry in your calendar list to access both, as it would make the UI very complicated. If you are a power user, you can manually edit the prefs.js file to create a calendar that has both a tasks and calendar parameter. Note however you are on your own doing this, if you experience any issues please don't let that reflect badly on the Provider itself.
-
 ### I received an invitation from a friend. When trying to accept, my Google Calendars are not in the select calendar dialog, or no dialog is shown
 You can only accept invitations into your primary calendar, i.e. the one named after you. Support for accepting invitations is not ideal due to various limitations, but I hope everything works. Please check the question on advanced preferences above for some settings that might help.
-
-### Why are attendees removed when editing events, or not synchronized?
-There are some issues around invitations that have caused a lot of grief, therefore the default is that attendees are not synchronized. I will revisit this decision in the future. Please see the Provider options page in the add-ons manager for more details. If you want to start slow, you can enable attendees but not enable sending notifications.
 
 ### Why do I see HTML tags in events when using other applications
 Thunderbird recently introduced a feature that enables editing event descriptions as HTML, which cannot be easily disabled. The Provider is therefore using HTML descriptions if there is reason to believe the content is HTML. 
@@ -77,4 +71,9 @@ Then we have Google, where the event field is a strange mix of HTML and plain te
 
 Then we have other apps, e.g. some Android apps. If these apps do not expect HTML in the description field, you will see HTML tags there. In [#316](https://github.com/kewisch/gdata-provider/issues/316) I will be adding an option to force the use of plain text, though beware this may cause some issues if you are accepting invitations that use HTML.
 
+### Why can't I create repeating tasks? I also can't delete repeating tasks.
+Unfortunately Google [does not expose the repeating property in their API](https://issuetracker.google.com/issues/170131592), therefore we can't interact with them. They are visible as normal tasks. As a consequence, when you delete a recurring task, it will [remove the current instance](https://issuetracker.google.com/issues/192637574) while a new repeat instance is created on Google's end.
+
+### Why can't I set a time for the due date of a task?
+Again Google's API [does not support a time component](https://issuetracker.google.com/issues/440750824) in the due date. In fact, they say the time will be discarded in their API description. 
 
